@@ -1,7 +1,7 @@
 
 # H1 Proposal
     
-    <img class="center" src="elements.png" alt="Element Picture">
+   [comment]: # (<img class="center" src="elements.png" alt="Element Picture">)
     
 ## H2 High Concept
 While defeating enemies and solving puzzles the player uses and collects abilities to become the most powerful wizard. The player will use their abilities to solve puzzles.
@@ -18,16 +18,14 @@ The player is collecting all of the abilities that they can in order to become t
 ## H2 Esthetics
 The graphics style will be styles in a 16 bit style with the sound being a somewhat simple ambient track. A lot of the sound will be based on the different abilities and elements that the player has at their disposal.
     
-    <img id="wind" class="proposalIMG" src="wind.jpg" alt="Wind Element Picture">
-    <img class="proposalIMG" src="earth.jpg" alt="Earth ELement Picture">
-    <img class="proposalIMG" src="fire.jpg" alt="Fire ELement Picture">
-    <img class="proposalIMG" src="water.jpg" alt="Water ELement Picture">
+ [comment]: #   <img id="wind" class="proposalIMG" src="wind.jpg" alt="Wind Element Picture">
+ [comment]: #   <img class="proposalIMG" src="earth.jpg" alt="Earth ELement Picture">
+ [comment]: #   <img class="proposalIMG" src="fire.jpg" alt="Fire ELement Picture">
+ [comment]: #   <img class="proposalIMG" src="water.jpg" alt="Water ELement Picture">
 
     
 ## H2 Gameplay
-The player will be able to choose up to two abilities that they can use at any one time. The player will also be able to switch between the abilites that they have aquired. The player will use these abilities as well as jumping to be able to defeat enemies and solve puzzles.
-       
-    <div class="gameplay">
+The player will be able to choose up to two abilities that they can use at any one time. The player will also be able to switch between the abilities that they have acquired. The player will use these abilities as well as jumping to be able to defeat enemies and solve puzzles.   
         
 ### H3 Control
 The controls will be keyboard and mouse worth the player using WASD to move, SPACE to jump, and using Q and E for the different abilities. The mouse would be used to aim the abilities.
