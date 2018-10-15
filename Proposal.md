@@ -18,10 +18,10 @@ The player is collecting all of the abilities that they can in order to become t
 ## Esthetics
 The graphics style will be styles in a 16 bit style with the sound being a somewhat simple ambient track. A lot of the sound will be based on the different abilities and elements that the player has at their disposal.
     
- [comment]: #   <img id="wind" class="proposalIMG" src="wind.jpg" alt="Wind Element Picture">
- [comment]: #   <img class="proposalIMG" src="earth.jpg" alt="Earth ELement Picture">
- [comment]: #   <img class="proposalIMG" src="fire.jpg" alt="Fire ELement Picture">
- [comment]: #   <img class="proposalIMG" src="water.jpg" alt="Water ELement Picture">
+ [comment]: #   (<img id="wind" class="proposalIMG" src="wind.jpg" alt="Wind Element Picture">)
+ [comment]: #   (<img class="proposalIMG" src="earth.jpg" alt="Earth ELement Picture">)
+ [comment]: #   (<img class="proposalIMG" src="fire.jpg" alt="Fire ELement Picture">)
+ [comment]: #   (<img class="proposalIMG" src="water.jpg" alt="Water ELement Picture">)
 
     
 ## Gameplay
