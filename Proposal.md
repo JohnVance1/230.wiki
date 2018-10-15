@@ -2,6 +2,7 @@
 # Proposal
     
    [comment]: # (<img class="center" src="elements.png" alt="Element Picture">)
+![Elements](https://github.com/JohnVance1/elements.png)
     
 ## High Concept
 While defeating enemies and solving puzzles the player uses and collects abilities to become the most powerful wizard. The player will use their abilities to solve puzzles.
