@@ -2,7 +2,7 @@
 # Proposal
     
    [comment]: # (<img class="center" src="elements.png" alt="Element Picture">)
-![Elements](https://github.com/JohnVance1/elements.png)
+![Elements](https://github.com/JohnVance1/230/elements.png)
     
 ## High Concept
 While defeating enemies and solving puzzles the player uses and collects abilities to become the most powerful wizard. The player will use their abilities to solve puzzles.
@@ -24,6 +24,10 @@ The graphics style will be styles in a 16 bit style with the sound being a somew
  [comment]: #   (<img class="proposalIMG" src="fire.jpg" alt="Fire ELement Picture">)
  [comment]: #   (<img class="proposalIMG" src="water.jpg" alt="Water ELement Picture">)
 
+![Air](https://github.com/JohnVance1/230/wind.jpg)
+![Earth](https://github.com/JohnVance1/230/earth.jpg)
+![Fire](https://github.com/JohnVance1/230/fire.jpg)
+![Water](https://github.com/JohnVance1/230/water.jpg)
     
 ## Gameplay
 The player will be able to choose up to two abilities that they can use at any one time. The player will also be able to switch between the abilities that they have acquired. The player will use these abilities as well as jumping to be able to defeat enemies and solve puzzles.   
